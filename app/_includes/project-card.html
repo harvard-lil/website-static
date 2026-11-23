@@ -6,11 +6,11 @@
   {% endif %}
   <div class="{{ background }} pt-9 pb-3 tbl:pt-0 tbl:pb-0 flex flex-col tbl:grid tbl:grid-cols-2 tbl:items-center relative overflow-hidden">
     <div class="flex items-start justify-start tbl:items-center tbl:justify-center px-6 tbl:px-0">
-      <img class="w-full max-w-33 min-h-33 max-h-33 pb-3 tbl:max-w-87 tbl:max-h-75 tbl:pb-0 object-contain object-left tbl:object-center" src="/assets/images/{{ logo }}" alt="{{ title }}">
+      <img class="w-full max-w-33 min-h-33 max-h-33 pb-3 tbl:max-w-87 tbl:max-h-75 tbl:pb-0 object-contain object-left tbl:object-center" src="/assets/images/{{ logo }}" alt="{{ title | smartify }}">
     </div>
     <div class="w-full p-6 pt-0 tbl:p-18 flex flex-col gap-5 tbl:gap-8">
-      <h2 class="h2">{{ title }}</h2>
-      <p class="body-text">{{ description }}</p>
+      <h2 class="h2">{{ title | smartify }}</h2>
+      <p class="body-text">{{ description | smartify }}</p>
       <div class="flex flex-col tbl:flex-row tbl:items-center gap-5 tbl:gap-8 pt-3 tbl:pt-6 whitespace-nowrap">
         {% if linkOne %}
           <span>{% include "arrow-link-inline.html", label: linkOneLabel, href: linkOne, target: "_blank", reverse: true %}</span>

@@ -26,7 +26,7 @@ layout: default
                 {% endif %}
                 <source srcset="/assets/images/events/{{ next_event.data.banner }}">
                 <img src="/assets/images/events/{{ next_event.data.banner }}"
-                    alt="Banner for {{ next_event.data.title }}"
+                    alt="Banner for {{ next_event.data.title | smartify }}"
                     class="img-full-width">
               </picture>
             </a>
