@@ -24,7 +24,7 @@
             href="{% if current_slug == tag_slug %}/blog{% else %}/blog/tag/{{ tag_slug }}/{% endif %}"{% if current_slug == tag_slug %} aria-current="true"{% endif %}
             data-no-swup
           >
-          {{ tag }}
+          {{ tag | smartify }}
           </a>
         </li>
       {% endfor %}

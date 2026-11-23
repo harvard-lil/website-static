@@ -96,7 +96,7 @@ layout: default
         {% for project in retired_projects %}
           <div class="body-text w-full {% if forloop.last %} pt-6 tbl:pt-9 {% else %} py-6 tbl:py-9 {% endif %} {% unless forloop.first %}border-t {% endunless %} border-black flex flex-col  md:grid md:grid-cols-12 gap-2 tbl:gap-6 relative">
             <h3 class="label col-span-3">{{ project.data.title }}</h3>
-            <span class="col-span-6">{{ project.data.what_does_it_do }}</span>
+            <span class="col-span-6">{{ project.data.what_does_it_do | smartify }}</span>
             {% if project.data.tags contains 'our_work' %}
               {% capture linkLabel %}
                 <span class="sr-only">{{ project.data.title }}, </span>Learn More
