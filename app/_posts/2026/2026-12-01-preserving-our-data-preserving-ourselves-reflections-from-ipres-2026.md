@@ -41,8 +41,8 @@ iPRES primarily focuses on cultural heritage, and throughout the four days of di
 Lastly, community infrastructure is as vital as technical infrastructure. In other words, protecting the individuals involved in data rescue is as important as the repositories in which rescued data are deposited. Burnout is a real and serious risk in rapid-response work. The DRP made a deliberate effort to build a culture of care, by acknowledging the need to (and power of) rest, celebrating milestones, and recognizing individual volunteers publicly and personally. Sustaining a volunteer base over time requires ongoing relational investment, particularly as the adrenaline of crisis fades and the efforts transition from emergency response to long-term stewardship.
 
 <figure class="items-center text-center">
-  <img class="aspect-5/4 object-center object-cover" src="https://lil-blog-media.s3.amazonaws.com/yukon-kuskokwim-delta.webp" alt="Photograph of the Yukon-Kuskokwim Delta from space" />
-  <figcaption>Yukon-Kuskokwim Delta from space (1999). Source: <a href="https://www.usgs.gov/media/images/yukon-delta/">United States Geological Survey</a>.</figcaption>
+  <img class="aspect-5/4 object-center object-cover" src="https://lil-blog-media.s3.amazonaws.com/yukon-kuskokwim-delta.webp" alt="Photograph of the Yukon–Kuskokwim Delta from space" />
+  <figcaption>Yukon–Kuskokwim Delta from space (1999). Source: <a href="https://www.usgs.gov/media/images/yukon-delta/">United States Geological Survey</a>.</figcaption>
 </figure>
 
 As we look to the future, reflecting on where we've been thus far and bringing with us optimism and new knowledge from iPRES, we are left with hope for future, sustained, global collaborations. We know that crises will continue: climate change, war, and the inherent fragility of digital objects. These all mean that emergency responses will be necessary globally. All we can do is prepare and invest in the communities that do the work.
