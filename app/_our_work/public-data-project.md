@@ -14,19 +14,20 @@ hero_image: pubdata-hero-wide.webp
 hero_image_square: pubdata-hero-square.webp
 hero_caption: |
   Photo credit: Warren K. Leffler, courtesy [Library of Congress](https://www.loc.gov/item/2016647339/)
-description: The Public Data Project is preserving civic ground truth by creating tools to save vulnerable datasets and building communities of librarians and technologists.
+description: The Public Data Project is preserving civic ground truth by creating tools to sustain vulnerable datasets and building communities of librarians and technologists.
 project_website:
 what_does_it_do: Preserving civic ground truth.
 sections:
   What Is the Public Data Project?: |
-    Launched in February 2025, the Public Data Project builds cutting-edge tools and interfaces that enable access, discovery, and monitoring of large government datasets. We are among the collective effort to change the cultural climate around government data, so that it is understood as a resource held in the public trust. Our work began with [copying 311,000 datasets from Data.gov between November 2024 and January 2025](https://lil.law.harvard.edu/blog/2025/02/06/announcing-data-gov-archive/). More recently, we [captured all public domain Smithsonian data](https://lil.law.harvard.edu/blog/2025/09/18/expanding-our-public-data-project-to-include-smithsonian-collections-data/).
+    Launched in February 2025, the Public Data Project builds cutting-edge tools and interfaces that enable access, discovery, and monitoring of large government datasets. We are among the collective effort to change the cultural climate around government data, so that it is understood as a resource held in the public trust. Our work began with [copying 311,000 datasets from Data.gov between November 2024 and January 2025](/blog/2025/02/06/announcing-data-gov-archive/). More recently, we [captured the Smithsonian's Open Access collection](/blog/2025/09/18/expanding-our-public-data-project-to-include-smithsonian-collections-data/) and have [copied the EPA's web archive](/blog/2026/12/11/announcing-the-epa-archive-mirror/).
 
-    Through technological innovation, inter-institutional collaboration, and pedagogical development, the Public Data Project is equipping a nationwide network of libraries, archives, and nonprofits with the tools they need to safeguard the most vulnerable U.S. federal data and to build the technical, organizational, and human infrastructure required for long-term, low-cost stewardship of public information. The Public Data Project builds on LIL's history with large-scale data and digital preservation projects, such as the [Caselaw Access Project](https://case.law) and [Perma.cc](https://perma.cc).
+    Through technological innovation, inter-institutional collaboration, and pedagogical development, the Public Data Project is equipping a nationwide network of libraries, archives, and nonprofits with the tools they need to safeguard the most vulnerable U.S. federal data and to build the technical, organizational, and human infrastructure required for long-term, low-cost stewardship of public information. The Public Data Project builds on LIL's history with large-scale data and digital preservation projects, such as the [Caselaw Access Project](https://case.law/) and [Perma.cc](https://perma.cc/).
 
     The Public Data Project's current work includes:
 
-    * Producing open-source data monitoring tools in collaboration with [America's Data Index](https://dataindex.us);
-    * Enhancing federal data access and visualization in collaboration with [Radiant Earth](https://radiant.earth);
+    * Producing open-source data monitoring tools that monitor changes and assess risks at scale;
+    * Enhancing federal data access, in collaboration with [Radiant Earth](https://radiant.earth);
+    * Developing techniques for collections discovery that enhances the value of government data for the public and embeds human expertise into the application of AI, in collaboration with the University of Washington and Boston University;
     * Developing pedagogical materials for the next generation of librarians and technologists;
     * Rethinking inter-governmental and inter-institutional frameworks for digital mutual aid to preserve cultural memory.
 
