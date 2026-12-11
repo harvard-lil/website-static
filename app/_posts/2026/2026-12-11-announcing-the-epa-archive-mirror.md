@@ -1,6 +1,6 @@
 ---
 title: Announcing the EPA Archive Mirror
-date: 2026-12-10T12:00:00-08:00
+date: 2026-12-11T12:00:00-08:00
 author:
   - christopher-setzer
 project: public-data-project
