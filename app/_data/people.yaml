@@ -1,5 +1,20 @@
 # LIL staff
 
+chealsye-bowley:
+  name: Chealsye Bowley
+  sort_name: Bowley
+  role: Perma.cc Legal Digital Scholarship Project Manager
+  bio: >
+    Chealsye is a librarian who has worked across the open access and open
+    education movements. Her work at LIL focuses on launching a system for
+    preserving and sharing legal scholarship using Digital Object Identifiers (DOIs)
+    within the Perma.cc service. She has an MLIS and MSc Science, Technology & Society.
+    Outside of work, she is a maker of miniatures, jam, and pottery.
+  email: cbowley@law.harvard.edu
+  image: chealsye-bowley.jpg
+  affiliated: true
+  current: true
+  section: Staff
 halle-burns:
   name: Halle Burns
   sort_name: Burns
