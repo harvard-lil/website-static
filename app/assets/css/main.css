@@ -272,29 +272,20 @@ lil-header.expanded .nav-menu__inner {
   transition: display 150ms ease 90ms
 }
 
-.interactive-link, .interactive-link-inline  {
-  position: relative;
-  background-image: linear-gradient(currentColor, currentColor);
-  background-position: 0 100%;
-  background-size: 100% 0;
-  background-repeat: no-repeat;
-  transition: background-size 0.2s ease;
+.interactive-link, .interactive-link-inline {
+  text-underline-offset: 0.222em;
+  text-decoration: 0em underline transparent;
+  transition: text-decoration 200ms ease, text-underline-offset 200ms ease;
 }
 
-.interactive-link:hover, .interactive-link-inline:hover {
-  background-size: 100% .1ch;
-}
-
-.interactive-link.dark, .interactive-link-inline.dark {
-  background-image: linear-gradient(var(--color-black), var(--color-black));
-}
-
+.interactive-link:hover, .interactive-link-inline:hover,
 .interactive-link.reverse, .interactive-link-inline.reverse {
-  background-size: 100% .1ch;
+  text-underline-offset: 0.155em;
+  text-decoration: 0.067em underline currentColor;
 }
 
 .interactive-link.reverse:hover, .interactive-link-inline.reverse:hover {
-  background-size: 100% 0;
+  text-decoration: 0em underline transparent;
 }
 
 .label-value {
@@ -484,16 +475,16 @@ lil-header.expanded .nav-menu__inner {
 }
 
 .expandable__content a {
-  position: relative;
-  background-image: linear-gradient(var(--color-black), var(--color-black));
-  background-position: 0 100%;
-  background-size: 100% .1ch;
-  background-repeat: no-repeat;
-  transition: background-size 0.2s ease;
+  text-underline-offset: 0.155em;
+  text-decoration: 0.067em underline currentColor;
+  transition: text-decoration 200ms ease;
+
+  /* Animate proportionally more slowly for larger text */
+  transition-duration: calc(200ms + 160ms * ((1em - 1rem) / (4.25 * 1rem)));
 }
 
 .expandable__content a:hover {
-  background-size: 100% 0;
+  text-decoration: 0em underline transparent;
 }
 
 html.is-changing .transition-main {
@@ -573,10 +564,6 @@ html.is-animating .transition-main {
 
   .page-hero__title {
     padding-bottom: 24px;
-  }
-
-  .nav-menu__list a, .footer-nav a {
-    text-decoration: none;
   }
 
   .expandable__toggle {
