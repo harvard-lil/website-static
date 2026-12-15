@@ -273,19 +273,28 @@ lil-header.expanded .nav-menu__inner {
   transition: display 150ms ease 90ms
 }
 
-.interactive-link, .interactive-link-inline {
+.interactive-link,
+.interactive-link-inline,
+.post-content a {
   text-underline-offset: 0.222em;
   text-decoration: 0em underline transparent;
-  transition: text-decoration 200ms ease, text-underline-offset 200ms ease;
+  transition:
+    text-decoration 200ms ease,
+    text-underline-offset 200ms ease;
 }
 
-.interactive-link:hover, .interactive-link-inline:hover,
-.interactive-link.reverse, .interactive-link-inline.reverse {
+.interactive-link:hover,
+.interactive-link-inline:hover,
+.interactive-link.reverse,
+.interactive-link-inline.reverse,
+.post-content a {
   text-underline-offset: 0.155em;
   text-decoration: 0.067em underline currentColor;
 }
 
-.interactive-link.reverse:hover, .interactive-link-inline.reverse:hover {
+.interactive-link.reverse:hover,
+.interactive-link-inline.reverse:hover,
+.post-content a:hover {
   text-decoration: 0em underline transparent;
 }
 
@@ -717,17 +726,6 @@ html.is-animating .transition-main {
 .post-content ol {
   list-style: decimal;
   padding-left: 25px;
-}
-
-.post-content a {
-  text-underline-offset: 0.155em;
-  text-decoration: 0.067em underline currentColor;
-  transition: text-decoration 200ms ease, text-underline-offset 200ms ease;
-}
-
-.post-content a:hover {
-  text-underline-offset: 0.222em;
-  text-decoration: 0em underline transparent;
 }
 
 @media (forced-colors: active) {
