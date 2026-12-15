@@ -623,3 +623,150 @@ html.is-animating .transition-main {
   list-style: disc;
   padding-left: 20px;
 }
+
+.post-content p:not(:has(img)) {
+  padding-bottom: 20px;
+}
+
+.post-content hr {
+  margin-bottom: 32px;
+  margin-top: 12px;
+}
+
+.post-content h1, .post-content h2, .post-content h3, .post-content h4, .post-content h5, .post-content h6 {
+  font-size: initial;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  font-weight: 500;
+}
+
+.post-content h1 {
+  font-size: 2em;
+}
+.post-content h2 {
+  font-size: 1.5em;
+}
+.post-content h3 {
+  font-size: 1.3em;
+}
+.post-content h4 {
+  font-size: 1em;
+}
+.post-content h5 {
+  font-size: 0.8em;
+}
+.post-content h6 {
+  font-size: 0.7em;
+}
+
+.post-content img {
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.post-content video {
+  margin-top: 20px;
+  margin-bottom: 40px;
+  max-width: 100%;
+  height: auto;
+}
+
+.post-content figure > img {
+  margin: 0;
+}
+
+.post-content figure > figcaption {
+  font-size: 0.65em;
+  line-height: 140%;
+  text-wrap-style: balance;
+}
+
+.post-content iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/10;
+  margin: 0;
+  padding: 0;
+}
+
+.post-content figure {
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-content figcaption {
+  font-size: 18px;
+}
+
+.post-content ul, .post-content ol {
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.post-content ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.post-content ol {
+  list-style: decimal;
+  padding-left: 25px;
+}
+
+.post-content a {
+  text-underline-offset: 0.155em;
+  text-decoration: 0.067em underline currentColor;
+  transition: text-decoration 200ms ease, text-underline-offset 200ms ease;
+}
+
+.post-content a:hover {
+  text-underline-offset: 0.222em;
+  text-decoration: 0em underline transparent;
+}
+
+@media (forced-colors: active) {
+  .post-content a {
+    transition: none;
+  }
+}
+
+.post-content blockquote {
+  margin: 0.5em 0 1em;
+  padding: 0.5em 1.5em 0;
+  font-size: 1.1em;
+  line-height: 1.5em;
+  text-wrap-style: balance;
+  border-left: 1px solid #5c6b72;
+  color: #5c6b72;
+}
+
+.post-content table {
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.post-content thead th {
+  font-weight: bold;
+  text-align: left;
+  padding: 10px 16px;
+  border-bottom: 2px solid #121212;
+}
+
+.post-content td {
+  padding: 10px 16px;
+  border-bottom: 1px solid #DCE2E5;
+  vertical-align: top;
+}
+
+.post-content tbody tr:last-child td {
+  border-bottom: none;
+}
