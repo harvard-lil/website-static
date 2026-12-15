@@ -104,6 +104,12 @@
   text-decoration: 0em underline transparent;
 }
 
+@media (forced-colors: active) {
+  .post-content a {
+    transition: none;
+  }
+}
+
 .post-content blockquote {
   margin: 0.5em 0 1em;
   padding: 0.5em 1.5em 0;

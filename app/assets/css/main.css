@@ -168,13 +168,14 @@ lil-header.expanded .logo {
 }
 
 .menu-button__bar {
+  --menu-bar-height: 4px;
   display: inline-block;
   width: 100%;
   position: absolute;
   top: 50%;
   transform: translateY(calc(-50% + 8px)) rotate(0deg);
-  @apply bg-black;
-  height: 4px;
+  height: var(--menu-bar-height);
+  background-color: var(--color-black);
   left: 0;
   transition: background-color 90ms ease 120ms, transform 90ms ease;
 }
@@ -426,15 +427,14 @@ lil-header.expanded .nav-menu__inner {
   width: 36px;
   height: 36px;
   border-radius: 36px;
-  border: 1.5px solid var(--color-black);
+  border: 1.5px solid currentColor;
   position: relative;
   transition: transform 150ms ease;
 }
 
 .expandable__icon span {
   width: 18px;
-  height: 1.5px;
-  background: var(--color-black);
+  border-top: 1.5px solid currentColor;
   position: absolute;
   top: 50%;
   left: 50%;
@@ -536,8 +536,8 @@ html.is-animating .transition-main {
   }
 
   .menu-button__bar {
+    --menu-bar-height: 3px;
     transform: translateY(calc(-50% + 6px)) rotate(0deg);
-    height: 3px;
   }
 
   .menu-button__bar:nth-child(2) {
@@ -587,6 +587,26 @@ html.is-animating .transition-main {
   .expandable__content--inner {
     padding-bottom: 32px;
     padding-top: 10px;
+  }
+}
+
+@media (forced-colors: active) {
+  .menu-button {
+    background-color: transparent;
+  }
+
+  .menu-button__bar, lil-header.expanded .menu-button__bar {
+    background-color: transparent;
+    border-top: var(--menu-bar-height) solid CanvasText;
+    transition: transform 90ms ease;
+  }
+
+  .expandable__icon, .expandable__icon span {
+    border-color: ButtonText;
+  }
+
+  .interactive-link, .interactive-link-inline, .expandable__content a {
+    transition: none;
   }
 }
 
