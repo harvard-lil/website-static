@@ -276,11 +276,12 @@ lil-header.expanded .nav-menu__inner {
 .interactive-link,
 .interactive-link-inline,
 .post-content a {
-  text-underline-offset: 0.222em;
+  text-underline-offset: 0.3em;
   text-decoration: 0em underline transparent;
+  text-decoration-skip-ink: none;
   transition:
-    text-decoration 200ms ease,
-    text-underline-offset 200ms ease;
+    text-decoration 250ms ease,
+    text-underline-offset 250ms ease;
 }
 
 .interactive-link:hover,
@@ -288,8 +289,8 @@ lil-header.expanded .nav-menu__inner {
 .interactive-link.reverse,
 .interactive-link-inline.reverse,
 .post-content a {
-  text-underline-offset: 0.155em;
-  text-decoration: 0.067em underline currentColor;
+  text-underline-offset: 0.23em;
+  text-decoration: 0.07em underline currentColor;
 }
 
 .interactive-link.reverse:hover,
