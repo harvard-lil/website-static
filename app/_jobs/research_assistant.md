@@ -8,8 +8,8 @@ Thinking about legal tech, civic tech, or cultural memory? We have options.
 
 **Research Assistants:** We’re seeking paid research assistants with a web
 development background to help us build open source legal
-tech and civic tech tools like [Perma.cc](/our-work/perma-cc){: .interactive-link.dark.reverse}, [opencasebook.org](/our-work/h2o/opencasebook.org){: .interactive-link.dark.reverse},
-and [Case.law](/our-work/caselaw-access-project){: .interactive-link.dark.reverse}.
+tech and civic tech tools like [Perma.cc](/our-work/perma-cc){: .interactive-link.reverse}, [opencasebook.org](/our-work/h2o/opencasebook.org){: .interactive-link.reverse},
+and [Case.law](/our-work/caselaw-access-project){: .interactive-link.reverse}.
 
 **Student Fellows:** We offer student fellow positions to provide mentorship to
 students working on independent projects in the field of
@@ -23,4 +23,4 @@ discuss.
 with a preference for students at Harvard Law School and
 Harvard University.
 
-**To apply:** send a statement of interest to [{{ site.email }}](mailto:{{ site.email }}?subject=Research%20Assistant%20position){: .interactive-link.dark.reverse}.
+**To apply:** send a statement of interest to [{{ site.email }}](mailto:{{ site.email }}?subject=Research%20Assistant%20position){: .interactive-link.reverse}.

@@ -1,6 +1,6 @@
 ---
 layout: default
-custom-css: ['post-content', 'syntax']
+custom-css: ['syntax']
 ---
 
 <section class="container pt-12 md:pt-18">
@@ -8,7 +8,7 @@ custom-css: ['post-content', 'syntax']
     {% include "tag-filter.html", tags: tags %}
     <div class="flex flex-col items-start gap-3 md:gap-6">
       <nav aria-label="breadcrumbs">
-        <a href="/blog/" class="label interactive-link dark reverse">Blog</a>
+        <a href="/blog/" class="label interactive-link reverse">Blog</a>
       </nav>
       <div class="w-full pb-9 border-b border-black">
         <h1 class="h2">{{ title | smartify }}</h1>
