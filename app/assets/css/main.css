@@ -168,13 +168,14 @@ lil-header.expanded .logo {
 }
 
 .menu-button__bar {
+  --menu-bar-height: 4px;
   display: inline-block;
   width: 100%;
   position: absolute;
   top: 50%;
   transform: translateY(calc(-50% + 8px)) rotate(0deg);
-  @apply bg-black;
-  height: 4px;
+  height: var(--menu-bar-height);
+  background-color: var(--color-black);
   left: 0;
   transition: background-color 90ms ease 120ms, transform 90ms ease;
 }
@@ -272,29 +273,30 @@ lil-header.expanded .nav-menu__inner {
   transition: display 150ms ease 90ms
 }
 
-.interactive-link, .interactive-link-inline  {
-  position: relative;
-  background-image: linear-gradient(currentColor, currentColor);
-  background-position: 0 100%;
-  background-size: 100% 0;
-  background-repeat: no-repeat;
-  transition: background-size 0.2s ease;
+.interactive-link,
+.interactive-link-inline,
+.post-content a {
+  text-underline-offset: 0.3em;
+  text-decoration: 0em underline transparent;
+  text-decoration-skip-ink: none;
+  transition:
+    text-decoration 250ms ease,
+    text-underline-offset 250ms ease;
 }
 
-.interactive-link:hover, .interactive-link-inline:hover {
-  background-size: 100% .1ch;
+.interactive-link:hover,
+.interactive-link-inline:hover,
+.interactive-link.reverse,
+.interactive-link-inline.reverse,
+.post-content a {
+  text-underline-offset: 0.23em;
+  text-decoration: 0.07em underline currentColor;
 }
 
-.interactive-link.dark, .interactive-link-inline.dark {
-  background-image: linear-gradient(var(--color-black), var(--color-black));
-}
-
-.interactive-link.reverse, .interactive-link-inline.reverse {
-  background-size: 100% .1ch;
-}
-
-.interactive-link.reverse:hover, .interactive-link-inline.reverse:hover {
-  background-size: 100% 0;
+.interactive-link.reverse:hover,
+.interactive-link-inline.reverse:hover,
+.post-content a:hover {
+  text-decoration: 0em underline transparent;
 }
 
 .label-value {
@@ -435,15 +437,14 @@ lil-header.expanded .nav-menu__inner {
   width: 36px;
   height: 36px;
   border-radius: 36px;
-  border: 1.5px solid var(--color-black);
+  border: 1.5px solid currentColor;
   position: relative;
   transition: transform 150ms ease;
 }
 
 .expandable__icon span {
   width: 18px;
-  height: 1.5px;
-  background: var(--color-black);
+  border-top: 1.5px solid currentColor;
   position: absolute;
   top: 50%;
   left: 50%;
@@ -484,16 +485,16 @@ lil-header.expanded .nav-menu__inner {
 }
 
 .expandable__content a {
-  position: relative;
-  background-image: linear-gradient(var(--color-black), var(--color-black));
-  background-position: 0 100%;
-  background-size: 100% .1ch;
-  background-repeat: no-repeat;
-  transition: background-size 0.2s ease;
+  text-underline-offset: 0.155em;
+  text-decoration: 0.067em underline currentColor;
+  transition: text-decoration 200ms ease;
+
+  /* Animate proportionally more slowly for larger text */
+  transition-duration: calc(200ms + 160ms * ((1em - 1rem) / (4.25 * 1rem)));
 }
 
 .expandable__content a:hover {
-  background-size: 100% 0;
+  text-decoration: 0em underline transparent;
 }
 
 html.is-changing .transition-main {
@@ -545,8 +546,8 @@ html.is-animating .transition-main {
   }
 
   .menu-button__bar {
+    --menu-bar-height: 3px;
     transform: translateY(calc(-50% + 6px)) rotate(0deg);
-    height: 3px;
   }
 
   .menu-button__bar:nth-child(2) {
@@ -575,10 +576,6 @@ html.is-animating .transition-main {
     padding-bottom: 24px;
   }
 
-  .nav-menu__list a, .footer-nav a {
-    text-decoration: none;
-  }
-
   .expandable__toggle {
     font-size: 16px;
     padding-block: 16px;
@@ -603,6 +600,26 @@ html.is-animating .transition-main {
   }
 }
 
+@media (forced-colors: active) {
+  .menu-button {
+    background-color: transparent;
+  }
+
+  .menu-button__bar, lil-header.expanded .menu-button__bar {
+    background-color: transparent;
+    border-top: var(--menu-bar-height) solid CanvasText;
+    transition: transform 90ms ease;
+  }
+
+  .expandable__icon, .expandable__icon span {
+    border-color: ButtonText;
+  }
+
+  .interactive-link, .interactive-link-inline, .expandable__content a {
+    transition: none;
+  }
+}
+
 @media (prefers-reduced-motion) {
   *, *:after, *:before {
     transition: none !important;
@@ -615,4 +632,140 @@ html.is-animating .transition-main {
   gap: 14px;
   list-style: disc;
   padding-left: 20px;
+}
+
+.post-content p:not(:has(img)) {
+  padding-bottom: 20px;
+}
+
+.post-content hr {
+  margin-bottom: 32px;
+  margin-top: 12px;
+}
+
+.post-content h1, .post-content h2, .post-content h3, .post-content h4, .post-content h5, .post-content h6 {
+  font-size: initial;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  font-weight: 500;
+}
+
+.post-content h1 {
+  font-size: 2em;
+}
+.post-content h2 {
+  font-size: 1.5em;
+}
+.post-content h3 {
+  font-size: 1.3em;
+}
+.post-content h4 {
+  font-size: 1em;
+}
+.post-content h5 {
+  font-size: 0.8em;
+}
+.post-content h6 {
+  font-size: 0.7em;
+}
+
+.post-content img {
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.post-content video {
+  margin-top: 20px;
+  margin-bottom: 40px;
+  max-width: 100%;
+  height: auto;
+}
+
+.post-content figure > img {
+  margin: 0;
+}
+
+.post-content figure > figcaption {
+  font-size: 0.65em;
+  line-height: 140%;
+  text-wrap-style: balance;
+}
+
+.post-content iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/10;
+  margin: 0;
+  padding: 0;
+}
+
+.post-content figure {
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-content figcaption {
+  font-size: 18px;
+}
+
+.post-content ul, .post-content ol {
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.post-content ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.post-content ol {
+  list-style: decimal;
+  padding-left: 25px;
+}
+
+@media (forced-colors: active) {
+  .post-content a {
+    transition: none;
+  }
+}
+
+.post-content blockquote {
+  margin: 0.5em 0 1em;
+  padding: 0.5em 1.5em 0;
+  font-size: 1.1em;
+  line-height: 1.5em;
+  text-wrap-style: balance;
+  border-left: 1px solid #5c6b72;
+  color: #5c6b72;
+}
+
+.post-content table {
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.post-content thead th {
+  font-weight: bold;
+  text-align: left;
+  padding: 10px 16px;
+  border-bottom: 2px solid #121212;
+}
+
+.post-content td {
+  padding: 10px 16px;
+  border-bottom: 1px solid #DCE2E5;
+  vertical-align: top;
+}
+
+.post-content tbody tr:last-child td {
+  border-bottom: none;
 }

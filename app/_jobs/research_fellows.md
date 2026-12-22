@@ -36,4 +36,4 @@ prorated depending on time commitment and other sources of
 support.
 
 **To apply:** Email a résumé and statement of interest to
-[{{ site.email }}](mailto:{{ site.email }}?subject=Fellowship){: .interactive-link.dark.reverse}.
+[{{ site.email }}](mailto:{{ site.email }}?subject=Fellowship){: .interactive-link.reverse}.

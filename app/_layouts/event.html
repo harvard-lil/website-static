@@ -1,17 +1,16 @@
 ---
 layout: default
-custom-css: ['post-content']
 ---
 
 <section class="container pt-20">
   <div class="flex flex-col gap-12 md:gap-30 mb-14">
     <div class="flex flex-col items-start gap-5">
       <nav aria-label="breadcrumbs">
-        <a href="/events" class="label interactive-link dark reverse">Events</a>
+        <a href="/events" class="label interactive-link reverse">Events</a>
       </nav>
       <div class="w-full flex flex-col md:grid gap-8 pb-10 border-b border-black">
         <h1 class="h2">
-          {{title}}
+          {{ title | smartify }}
           <br>
           <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
         </h1>

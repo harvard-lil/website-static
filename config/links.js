@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { load } from "js-yaml";
 
 // Server-side redirects that are not built from this repo
-const SERVER_SIDE_REDIRECTS = ["/data-gov-archive", "/lawskills-hub"];
+const SERVER_SIDE_REDIRECTS = ["/data-gov-archive", "/epa-archive-mirror", "/lawskills-hub"];
 
 function isServerSideRedirect(path) {
   return SERVER_SIDE_REDIRECTS.some(
