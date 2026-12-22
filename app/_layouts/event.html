@@ -10,7 +10,7 @@ layout: default
       </nav>
       <div class="w-full flex flex-col md:grid gap-8 pb-10 border-b border-black">
         <h1 class="h2">
-          {{title}}
+          {{ title | smartify }}
           <br>
           <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
         </h1>
